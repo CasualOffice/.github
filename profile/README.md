@@ -18,6 +18,37 @@ Spreadsheets · Documents · Slides · PDF · Desktop — real-time co-editing,
 
 ---
 
+## Featured: OpenCanvas by CasualOffice
+
+**[OpenCanvas](https://github.com/CasualOffice/opencanvas) is the open-source collaborative
+workspace engine for your application.** Documents, spreadsheets, databases, whiteboards,
+diagrams and project management, together in one embeddable, real-time collaborative canvas.
+Built with Rust, WebAssembly and Yjs; self-hosted and Apache-2.0.
+
+Your application owns the users, permissions and data; OpenCanvas handles the collaborative
+editing and saves the file back to you. It plugs into Nextcloud (with Talk), Jitsi Meet,
+Mattermost channels and Element / Matrix, or into your own app with a signed launch token.
+
+- Spreadsheet block on the OpenCalc engine, with `.xlsx` and `.ods` import and `.xlsx` export,
+  and charts linked to live data
+- Databases with formulas, relations and rollups, board, calendar, Timeline (Gantt) and
+  Workload views, and virtualized tables at 100,000 rows
+- Whiteboards and diagrams, with draw.io and Excalidraw import
+- Benchmarks published with their hardware and load mix
+
+**[Try the live demo](https://canvas.casualoffice.org/app/#demo) ·
+[Website](https://canvas.casualoffice.org) ·
+[Quick start](https://canvas.casualoffice.org/docs/getting-started.html) ·
+[Repository](https://github.com/CasualOffice/opencanvas)** — release 0.4.0, early, with
+best-effort support.
+
+**Sister project: [OpenCalc](https://github.com/CasualOffice/opencalc)**, the embeddable
+spreadsheet engine whose engine powers OpenCanvas's Spreadsheet block: `.xlsx` in and out, 347 of
+the 356 spec functions, a WASM canvas grid and server-mediated co-editing.
+[calc.casualoffice.org](https://calc.casualoffice.org)
+
+---
+
 ## The apps
 
 These are the things you deploy and open. Every one of them treats the file as the
@@ -43,6 +74,7 @@ replacements for the apps.
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| **[opencanvas](https://github.com/CasualOffice/opencanvas)** | **OpenCanvas** — the open-source collaborative workspace engine applications embed: documents, spreadsheets, databases (formulas, relations, rollups, Gantt), whiteboards and diagrams in one real-time canvas. Rust server on the Yjs protocol; the host app keeps users, permissions and files. Integrations for Nextcloud, Jitsi Meet, Mattermost channels and Element. | 0.4.0 · [canvas.casualoffice.org](https://canvas.casualoffice.org) · [live demo](https://canvas.casualoffice.org/app/#demo) |
 | **[opencalc](https://github.com/CasualOffice/opencalc)** | **OpenCalc** — an embeddable spreadsheet engine. Reads and writes `.xlsx` (plus CSV/TSV/PSV), calculates 347 of the 356 spec functions including `LET`, `LAMBDA` and dynamic arrays, and paints a WASM canvas grid. Server-mediated OT, so co-editing needs no sticky sessions. Ships as `@opencalc/sheet` on npm, as a Rust crate, and behind WOPI. Successor to `sheets`. | alpha · [calc.casualoffice.org](https://calc.casualoffice.org) · [live editor](https://calc.casualoffice.org/editor.html) |
 | **[opendoc](https://github.com/CasualOffice/opendoc)** | **OpenDoc** — a deterministic Word-document engine. Reads and writes `.docx`, holds the document in a normalized editable model, and lays it out and renders it to pixels for native, WebAssembly and headless hosts — no browser, server or UI framework required. Successor to `docs`. | pre-release · [opendoc.casualoffice.org](https://opendoc.casualoffice.org) · [live editor](https://opendoc.casualoffice.org/editor.html?demo=1) |
 | **[core](https://github.com/CasualOffice/core)** | A pure-Rust engine that reads, writes and converts office documents — DOCX, ODT, PDF, Markdown, plain text — with WebAssembly and C FFI bindings. | active |
@@ -76,6 +108,7 @@ data-handover, this is that, self-hosted:
 - **Casual Slides** → Google Slides · PowerPoint Online
 - **Casual PDF** → Acrobat · PDF SaaS editors
 - **Enclave** → SharePoint · enterprise content management
+- **OpenCanvas** → Notion · Miro · Coda-style workspaces, embedded in your own app
 
 Every product opens the canonical Microsoft format directly — no proprietary container, no
 one-way export.
@@ -140,3 +173,5 @@ components preserve upstream MIT attribution where required.
 - Web: [casualoffice.org](https://casualoffice.org)
 - Email: [sachin@casualoffice.org](mailto:sachin@casualoffice.org) — contributing, membership, or using this at work
 - Issues + discussions live in each repo above.
+
+*Product names such as Notion, Miro, Coda, Nextcloud, Jitsi and Mattermost are trademarks of their respective owners and are used only to identify those products. CasualOffice projects are independent and not affiliated with or endorsed by them.*
